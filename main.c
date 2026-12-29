@@ -73,7 +73,7 @@ int main(int argc, char *argv[])
 		{.name = 0, .has_arg = 0, .flag = 0, .val = 0},
 	};
 	const char *shortopt = "r::f::n::d::l::p::m";
-	char op;
+	int op;
 	struct zus_thread_params tp;
 	const char *path = NULL;
 	int err, flags = 0;
